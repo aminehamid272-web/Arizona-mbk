@@ -1,0 +1,98 @@
+/* Infinite RTL Slider - About Section */
+.about-slider-container {
+  margin: 3rem 0;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.slider-wrapper {
+  position: relative;
+  height: 450px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #FF6B35 #f1f1f1;
+}
+
+.slider-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.slider-wrapper::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.slider-wrapper::-webkit-scrollbar-thumb {
+  background: #FF6B35;
+  border-radius: 10px;
+}
+
+.slider-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #F7931E;
+}
+
+
+.infinite-slider {
+  display: flex;
+  height: 100%;
+  gap: 1.5rem;
+  padding: 0 2rem;
+  cursor: grab;
+}
+
+.infinite-slider:active {
+  cursor: grabbing;
+}
+
+.slider-item {
+  flex-shrink: 0;
+  width: 400px;
+  height: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.slider-item:hover {
+  transform: scale(1.02);
+}
+
+.slider-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@keyframes rtl-infinite {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%); /* RTL - move right to left */
+  }
+}
+
+/* Native scrollbar + drag */
+.slider-wrapper {
+  scrollbar-width: thin !important;
+}
+
+@media (max-width: 768px) {
+  .slider-item {
+    width: 250px;
+  }
+  
+  .infinite-slider {
+    animation-duration: 35s;
+    gap: 1rem;
+    padding: 0 1rem;
+  }
+}
+
+/* Performance */
+.infinite-slider {
+  will-change: transform;
+}
+

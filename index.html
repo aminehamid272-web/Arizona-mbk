@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arizona Cafe/Restaurant - مقهى بلقصيري</title>
+    <link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="infinite-slider.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="https://res.cloudinary.com/dtv8vqxxv/image/upload/v1774375603/482201419_1153319672868004_1883749670924470021_n_trxonp.jpg" alt="شعار أريزونا" class="logo-img">
+                    <h2 class="logo-text">Arizona Cafe/Restaurant</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#about">عنا</a></li>
+                    <li><a href="#menu">القائمة</a></li>
+                    <li><a href="#contact">تواصل</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>مرحبا بكم في  Arizona Cafe/Restaurant</h1>
+            <p>أشهى المأكولات وألذ قهوة في قلب بلقصيري</p>
+            <a href="#menu" class="cta-button">احجز الآن</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title-card fade-in">
+                <h2>عنا</h2>
+            </div>
+
+            <p class="section-content">Arizona هو وجهتكم المفضلة في مقهى بلقصيري للاستمتاع بأشهى المأكولات والمشروبات. نقدم خدمة عالية الجودة في أجواء مريحة.</p>
+
+            <!-- Infinite RTL Slider -->
+            <div class="about-slider-container fade-in">
+                <div class="slider-wrapper">
+                    <div class="slider-track infinite-slider">
+                        <div class="slider-item">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqTK4n3B_8SsSeidx9Hl7N6XeWoUxoEYRoldhebQFsAuo-AfZLiNamUGqTkDvV48AfveFDxDSu9oG6KlZRqI9poTZQDjCtPZcN5hsi18tzecxLVwBN1SiUOqamhi1sIABqeA_UM=s1360-w1360-h1020-rw" alt="صورة 1">
+                        </div>
+                        <div class="slider-item">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweqyCBzQ1YDlhhd5X0WV59a9ieS9nbM98nXMiswq7vb708T6ja55mpZATJ8iWqHzI1dg1CotXgoyr36SbeYgNTd7jaojjAwX79dEu_kn5v7T0DWiVAfNWTB56Vt40CvmwXooH9-k=s1360-w1360-h1020-rw" alt="صورة 2">
+                        </div>
+                        <div class="slider-item">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepGXzqc7mHhyvam4PuV7x-dILxqIQkjyv-2fNAeNt8VMTBFcYm1Rb6bMAjJcC6SjiGL7r_MMxY406jXpwNss8ymuvjCmjuhVzTlzSDrLHt4JTINar4GqGPXoGQy-M8PmxRmeCArKQ=s1360-w1360-h1020-rw" alt="صورة 3">
+                        </div>
+                        <div class="slider-item">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepJwE60ze_pwz7NMpPMhpPA7BInPGavLzSM8fSY6rTN4ExQ-tClEinhDYvyqYgxXm2oN-mgQwz_LzuR2eY2DTxr-nNFzr75BI-Y3crGjRFyZL5rVlo5JqoYsACA29g3fbVW8_0n=s1360-w1360-h1020-rw" alt="صورة 4">
+                        </div>
+                        <div class="slider-item">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq0w56pMdBVfEjBL1Zd7nSaDvy0s_CZczkCUZndzMusdRiIrX3UVagDjl1M5vNFTvrTLiNEuzR2L85ZSAhGMFvAJVX_tmfc71YZ6sUxHbfem7LQyoSw-DUeU28XAs4xcZBvSB_KXg=s1360-w1360-h1020-rw" alt="صورة 5">
+                        </div>
+                        <div class="slider-item">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwep3P6OEU6SjLwsa9iermcA1114IK-3kPibDd_HdijE4mkab75i70S2xwvM0xKO1Ny-BcTGsKHbeywH2FZiRzwWRGvsE65HeOu5Tq0kfOdR4s9RV2g_a7dKpcnLgQjcWN5UgdEuinA=s1360-w1360-h1020-rw" alt="صورة 6">
+                        </div>
+                        <div class="slider-item">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoGC13iWAxZPB3erPUaaa9rYJ6uuDrVrlRgiqcPUWvBvAuYUrDBiE93liIbxkKTBp4OuP7xTaGevHDQgCrN5GBXCHmSMA6RWI8hGn5gcxRLuKiK6DPzdOkSnSs00OjLnl-3w3Ie=s1360-w1360-h1020-rw" alt="صورة 7">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-title-card fade-in">
+                <h2>القائمة</h2>
+            </div>
+            <div class="menu-tabs">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="drinks">المشروبات</button>
+                    <button class="tab-btn" data-tab="meals">الوجبات</button>
+                </div>
+                
+                <!-- المشروبات -->
+                <div id="drinks" class="tab-content active fade-in">
+                    <div class="menu-items-grid">
+                        <div class="menu-card">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3qfTfuijl7JKLWSK49CjAeFjJusB3ClxefQ&s" alt="إسبريسو">
+                            <div class="card-info">
+                                <h4>إسبريسو</h4>
+                                <p>قهوة إيطالية قوية</p>
+
+                                <span class="price">15 DH</span>
+                               <button class="order-btn" data-item="إسبريسو">طلب</button> 
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF16Px4UUt0n_Li_0QmBeO93jQCy342ou__g&s" alt="كابتشينو">
+                            <div class="card-info">
+                                <h4>كابتشينو</h4>
+                                <p>قهوة مع رغوة الحليب</p>
+                                <span class="price">20 DH</span>
+                                <button class="order-btn" data-item="كابتشينو">طلب</button>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpkkjHq3vhxBehI_qfTWoCbLU7gfMotLvkTA&s" alt="لاتيه">
+                            <div class="card-info">
+                                <h4>لاتيه</h4>
+                                <p>قهوة مع حليب ساخن</p>
+                                <span class="price">22 DH</span>
+                                <button class="order-btn" data-item="لاتيه">طلب</button>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://www.sehatok.com/sites/default/files/styles/details_page_image_large/public/2025-12/%D9%81%D9%88%D8%A7%D8%A6%D8%AF%20%D8%B9%D8%B5%D9%8A%D8%B1%20%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84.jpg?h=f2fcf546&itok=--FLn809" alt="عصير برتقال">
+                            <div class="card-info">
+                                <h4>عصير برتقال</h4>
+                                <p>عصير طازج 100%</p>
+                                <span class="price">18 DH</span>
+                                <button class="order-btn" data-item="عصير برتقال">طلب</button>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://ar.hoututea.com/uploads/202236237/i202204231549101192173.webp" alt="شاي نعناع">
+                            <div class="card-info">
+                                <h4>شاي نعناع</h4>
+                                <p>شاي مغربي تقليدي</p>
+                                <span class="price">12 DH</span>
+                                <button class="order-btn" data-item="شاي نعناع">طلب</button>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3qSOcFoDWhMpchOBZjyuHH01bDTdsgLvzSw&s" alt="قهوة أمريكية">
+                            <div class="card-info">
+                                <h4>قهوة أمريكية</h4>
+                                <p>قهوة فلتر طويلة</p>
+                                <span class="price">16 DH</span>
+                                <button class="order-btn" data-item="قهوة أمريكية">طلب</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الوجبات -->
+                <div id="meals" class="tab-content fade-in">
+                    <div class="menu-items-grid">
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="برغر">
+                            <div class="card-info">
+                                <h4>برغر لحم</h4>
+                                <p>برغر 200g مع بطاطس</p>
+                                <span class="price">45 DH</span>
+                                <button class="order-btn" data-item="برغر لحم">طلب</button>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400" alt="شاورما">
+                            <div class="card-info">
+                                <h4>شاورما دجاج</h4>
+                                <p>شاورما عربية مع صلصة</p>
+                                <span class="price">38 DH</span>
+                                <button class="order-btn" data-item="شاورما دجاج">طلب</button>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://kitchen.sayidaty.net/uploads/small/48/4877a62611e698282a12a01f03c67104_w750_h500.jpg" alt="باستا">
+                            <div class="card-info">
+                                <h4>باستا بولونيز</h4>
+                                <p>باستا مع صلصة اللحم</p>
+                                <span class="price">42 DH</span>
+                                <button class="order-btn" data-item="باستا بولونيز">طلب</button>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://kitchen.sayidaty.net/uploads/small/99/99ee89c91389da1bede552b83df43d86_w750_h500.jpg" alt="سلطة">
+                            <div class="card-info">
+                                <h4>سلطة سيزر</h4>
+                                <p>سلطة مع دجاج مشوي</p>
+                                <span class="price">35 DH</span>
+                                <button class="order-btn" data-item="سلطة سيزر">طلب</button>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_RayNeIkp3eEYh31LrUuHiXXslCirOojfSg&s" alt="بيتزا">
+                            <div class="card-info">
+                                <h4>بيتزا مارغريتا</h4>
+                                <p>بيتزا إيطالية كلاسيكية</p>
+                                <span class="price">55 DH</span>
+                                <button class="order-btn" data-item="بيتزا مارغريتا">طلب</button>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400" alt="تاكو">
+                            <div class="card-info">
+                                <h4>تاكو لحم</h4>
+                                <p>تاكو مكسيكي حار</p>
+                                <span class="price">40 DH</span>
+                                <button class="order-btn" data-item="تاكو لحم">طلب</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title-card fade-in">
+                <h2>تواصل معنا</h2>
+            </div>
+            <div class="contact-info">
+                <p><strong>الهاتف:</strong> 0537905095</p>
+                <p><strong>العنوان:</strong> H2GQ+VHM, Mechra Bel Ksiri</p>
+            </div>
+            <div id="map" style="height: 400px; margin-top: 20px;"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Arizona Cafe/Restaurant. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
